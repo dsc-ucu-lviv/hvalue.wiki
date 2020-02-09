@@ -1,7 +1,7 @@
 Agenda  | 
 ------------- | 
-[Login & Registration page](#login_&_registration_page)  | 
-[Default page (with map)](#default_page)  | 
+[Login & Registration page](#login-&-registration_page)  | 
+[Default page (with map)](#default-page)  | 
 
 
 # Login & Registration page 
